@@ -1,10 +1,20 @@
-[
-  {
-    "name": "Sky View Tv",
-    "description": "Sky View Online ISP TV Server",
-    "manifestUrl": "11plus.live",
-    "tvTypes": ["TvSeries", "Movie", "LiveTv"],
-    "language": "bn",
-    "status": 1
-  }
-]
+{
+    "pluginUrl": "https://raw.githubusercontent.com/mostofahabib270/cloudstream-tv/refs/heads/main/skyview.json",
+    "name": "Skyviewonline Tv",
+    "description": "Sky View Online ISP TV Server Provider",
+    "metadata": {
+        "author": "Mostofa Habib",
+        "version": 1,
+        "language": "bn",
+        "tvTypes": [
+            "LiveTv"
+        ]
+    },
+    "pluginLists": [
+        {
+            "name": "Skyview Live",
+            "url": "http://ott.11plus.live/",
+            "type": "iptv"
+        }
+    ]
+}
