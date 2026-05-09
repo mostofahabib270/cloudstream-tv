@@ -1,20 +1,24 @@
-{
-    "pluginUrl": "https://raw.githubusercontent.com/mostofahabib270/cloudstream-tv/refs/heads/main/skyview.json",
-    "name": "Skyviewonline Tv",
-    "description": "Sky View Online ISP TV Server Provider",
-    "metadata": {
-        "author": "Mostofa Habib",
-        "version": 1,
+[
+    {
+        "iconUrl": "http://ott.11plus.live/assets/images/live.png",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mostofahabib270/cloudstream-tv",
+        "fileSize": 14662,
+        "status": 1,
         "language": "bn",
+        "authors": [
+            "mostofahabib270",
+            "Dilip"
+        ],
         "tvTypes": [
-            "LiveTv"
-        ]
+            "Movie",
+            "TvSeries",
+            "Live Tv"
+        ],
+        "version": 7,
+        "internalName": "SkyviewTv",
+        "description": "Skyviewonline BDIX Tv server",
+        "url": "http://ott.11plus.live/",
+        "name": "SkyviewTv"
     },
-    "pluginLists": [
-        {
-            "name": "Skyview Live",
-            "url": "http://ott.11plus.live/",
-            "type": "iptv"
-        }
-    ]
-}
+]
