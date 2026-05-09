@@ -1,0 +1,8 @@
+{
+    "name": "Mostofa's Skyview repository",
+    "description": "Skyviewonline Isp's BDIX Tv Server repository",
+    "manifestVersion": 1,
+    "pluginLists": [
+      "https://raw.githubusercontent.com/mostofahabib270/cloudstream-tv/refs/heads/main/skyview.json"
+    ]
+}
