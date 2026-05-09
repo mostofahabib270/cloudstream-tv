@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Sky View Tv",
+    "description": "Sky View Online ISP TV Server",
+    "manifestUrl": "11plus.live",
+    "tvTypes": ["TvSeries", "Movie", "LiveTv"],
+    "language": "bn",
+    "status": 1
+  }
+]
